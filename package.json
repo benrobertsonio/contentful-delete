@@ -8,7 +8,7 @@
     "url": "https://github.com/contentful/starter-gatsby-blog/issues"
   },
   "dependencies": {
-    "gatsby": "^3.14.0",
+    "gatsby": "^5.16.0",
     "gatsby-image": "^3.10.0",
     "gatsby-plugin-image": "^1.10.1",
     "gatsby-plugin-postcss": "^4.10.0",
